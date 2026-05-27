@@ -129,10 +129,11 @@ window.iniciarViaje = async function() {
     if (!caracteristicaTxRx) {
       alert("Selecciona tu carrito en la lista que aparecerá a continuación...");
       
-      // Filtramos por el servicio FFE0 que maneja tu HC-05 (ANALIZADORAGUA)
-      dispositivoBluetooth = await navigator.bluetooth.requestDevice({
-        filters: [{ services: ['0000ffe0-0000-1000-8000-00805f9b34fb'] }]
-      });
+  
+dispositivoBluetooth = await navigator.bluetooth.requestDevice({
+  acceptAllDevices: true,
+  optionalServices: ['0000ffe0-0000-1000-8000-00805f9b34fb']
+});
 
       const servidorGatt = await dispositivoBluetooth.gatt.connect();
       const servicio = await servidorGatt.getPrimaryService('0000ffe0-0000-1000-8000-00805f9b34fb');
