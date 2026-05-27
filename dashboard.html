@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>SICAE Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- LEAFLET -->
+
+  <link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+</head>
+
+<body class="dashboard-body">
+
+  <div class="dashboard-container">
+
+    <!-- LOGO -->
+
+    <div class="logo-section">
+
+      <h1>S I C A E</h1>
+
+      <div class="line"></div>
+
+      <p>
+
+        SISTEMA INTELIGENTE
+        DE CONDUCCIÓN
+        AUTÓNOMA EMERGENTE
+
+      </p>
+
+    </div>
+
+    <!-- PERFIL -->
+
+    <div class="profile-section">
+
+      <div class="profile-image">
+
+        👤
+
+      </div>
+
+      <div class="profile-info">
+
+        <h2 id="nombreUsuario">
+
+          Usuario
+
+        </h2>
+
+        <p id="usuarioTexto">
+
+          👤 Usuario:
+
+        </p>
+
+        <p id="correoTexto">
+
+          ✉️ Email:
+
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- CARDS -->
+
+    <div class="cards">
+
+      <div class="card">
+
+        <h3>Velocidad</h3>
+
+        <p>12 km/h</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Distancia</h3>
+
+        <p>45 cm</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Estado</h3>
+
+        <div class="online-box">
+
+          <span class="dot"></span>
+
+          En línea
+
+        </div>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Modo</h3>
+
+        <p>Autónomo</p>
+
+      </div>
+
+    </div>
+
+    <!-- BOTONES -->
+
+    <div class="buttons-section">
+
+      <button
+      class="blue"
+      onclick="iniciarViaje()">
+
+        ▶ Iniciar viaje
+
+      </button>
+
+      <button
+      class="gray"
+      onclick="detenerViaje()">
+
+        ⏹ Detener
+
+      </button>
+
+    </div>
+
+    <!-- MAPA -->
+
+    <div class="map-section">
+
+      <div class="map-box">
+
+        <h3>MAPA EN TIEMPO REAL</h3>
+
+        <div id="map"></div>
+
+      </div>
+
+      <!-- RADAR -->
+
+      <div class="radar-box">
+
+        <h3>VISUALIZACIÓN NEO 6M</h3>
+
+        <div class="radar">
+
+          <div class="circle c1"></div>
+          <div class="circle c2"></div>
+          <div class="circle c3"></div>
+          <div class="circle c4"></div>
+
+          <div class="scanner"></div>
+
+          <div class="car">
+
+            🚗
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- COORDENADAS -->
+
+    <div class="coords">
+
+      <h3>COORDENADAS DESTINO</h3>
+
+      <div class="coords-inputs">
+
+        <input
+        id="latitud"
+        type="text"
+        placeholder="Latitud">
+
+        <input
+        id="longitud"
+        type="text"
+        placeholder="Longitud">
+
+        <p id="destinoTexto">
+
+Destino:
+Sin establecer
+
+</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- LEAFLET -->
+
+  <script
+  src="https://unpkg.com/leaflet/dist/leaflet.js">
+  </script>
+
+  <!-- SCRIPT -->
+
+  <script
+  type="module"
+  src="script.js">
+  </script>
+
+</body>
+
+</html>
